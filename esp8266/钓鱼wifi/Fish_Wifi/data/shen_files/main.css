@@ -1,0 +1,194 @@
+body {
+    background-image: url(../shen_files/background.jpg);
+    background-repeat: no-repeat;
+}
+
+.navbar {
+	margin-bottom: 50px;
+	margin-top: 15px;
+}
+
+.navbar-trans {
+    min-height: 40px;
+    background-color: transparent;
+}
+
+.container-fluid {
+    padding-right: 0;
+    padding-left: 0;
+    width: 50%;
+    margin: 0 auto;
+    background: white;
+    border-radius: 30px;
+}
+
+.row-fluid {
+	padding: 0 20px;
+}
+
+.row-no-padding {
+	padding: 0;
+}
+
+.form-signin {
+	margin: 0 20px 40px;
+}
+
+.form-signin-heading {
+	text-align: center;
+	margin: 30px auto 40px;
+}
+
+.notice-heading {
+	margin: 30px 0 0 10px;
+}
+
+.checkbox {
+	margin-bottom: 25px;
+}
+
+.others {
+	margin-top: 11px;
+    text-align: center;
+}
+
+.row-margin {
+	padding: 0;
+	margin-top: 10px;
+	margin-bottom: 15px;
+}
+
+.phone {
+	text-align: right;
+	padding-right: 15px;
+}
+
+.phone img {
+	margin-right: 10px;
+}
+
+.weixin {
+	padding-left: 20px;
+}
+
+.weixin img {
+	margin-right: 10px;
+}
+
+.ft.links {
+    font-size: 14px;
+    text-align: center;
+    color: rgb(61, 158, 235);
+}
+
+.links_item:first-child {
+    border-left-width: 0;
+}
+
+.links_item.no_extra {
+    border-left-width: 0;
+}
+
+.ft .links_item {
+    border-left-color: rgb(61, 158, 235);
+}
+
+.links_item {
+    display: inline-block;
+    vertical-align: middle;
+    padding: 0 1em;
+    line-height: 1em;
+    border-left: 1px solid #d9dadc;
+}
+
+li {
+    display: list-item;
+    text-align: -webkit-match-parent;
+}
+
+.links-qrcode {
+    display: none;
+    position: absolute;
+    right: -3px;
+    top: 64px;
+    margin: 0 3px 3px;
+    border: 1px solid rgba(0,0,0,.12);
+    border: 1px solid #ebebeb\9;
+    border-top: 1px solid #ddd;
+    box-shadow: 0 1px 3px rgba(0,0,0,.096);
+    overflow: hidden;
+    float: left;
+    z-index: 999;
+    width: 189px;
+    height: 180px;
+    background-color: #fff;
+    margin: 0;
+    padding: 20px 0 0;
+}
+
+.links-qrcode a {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    margin: 0;
+}
+
+.links-qrcode a p {
+    color: #666;
+    margin-top: 10px;
+}
+
+.middle {
+	height: 30em;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+input[type="color"],
+.uneditable-input {
+    height: 40px;
+    font-size: 18px;
+    line-height: 40px;
+}
+
+@media (max-width: 1024px) {
+	.container-fluid {
+		width: 80%;
+        margin: 0 auto;
+	}
+    .row-error {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+.row-error {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.gtcode {
+    line-height: 30px;
+    padding: 4px 10px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.wifi-info {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #666;
+    text-align: center;
+}
+
+.thumbnail {
+    margin-top: 30px;
+    border: 0px;
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0.055);
+}

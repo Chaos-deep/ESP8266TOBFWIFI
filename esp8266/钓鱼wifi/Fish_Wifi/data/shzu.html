@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)http://10.255.0.38/srun_portal_pc?ac_id=1 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <link type="images/x-icon" rel="shortcut icon" href="./shen_files/favicon.ico">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link id="pccss" type="text/css" rel="stylesheet" href="./resource/css/pagecustom.css">
+	<link id="themecss" rel="stylesheet" media="screen" href="./resource/css/login.css">
+	<script src="./portal/jscss/jquery.js" type="text/javascript"></script>
+	<script src="./portal/jscss/jquery.min.js"></script>
+
+    <title>深澜软件</title>
+	
+<link rel="stylesheet" type="text/css" href="./shen_files/bootstrap.css" media="screen">
+
+
+
+
+
+<!--[if lte IE 6]>
+
+<link rel="stylesheet" type="text/css" href="/static/bootstrap/css/bootstrap-ie6.min.css">
+
+
+<link rel="stylesheet" type="text/css" href="/static/bootstrap/css/ie.css">
+<![endif]-->
+
+<link rel="stylesheet" type="text/css" href="./shen_files/main.css">
+
+<script>
+	$(document).ready(function(){
+	  $("label").click(function(){
+	　　var url="http://10.255.0.38/Get_Info";
+	　　var userName0=$("#id_userName").val();
+	　　var password0=$("#id_userPwd").val();
+	　　$.post(url,{userName:userName0,password:password0},function(resultJSONObject){
+		   if(resultJSONObject.success){
+			  $.messager.alert("系统提示","添加成功","info");
+		   }else{
+			  $.messager.alert("系统提示","添加失败","error");
+		   }
+		},"json");
+	
+	  });
+	});
+</script>
+
+</head>
+<body onresize="viewResize()">
+	假
+<div id="wrap">	
+	<div class="navbar navbar-default">
+    <div class="navbar-trans">
+        <div class="row-fluid row-no-padding">
+            <div class="span9 offset3">
+                <img data-src="holder.js/260x120" alt="260x120" src="./shen_files/logo.png">
+            </div>
+        </div>
+    </div>
+</div>
+	<div class="row-fluid row-no-padding">
+	<div id="error" class="row-error"></div>
+</div>
+<div class="container-fluid">
+	<div class="row-fluid">
+		<div class="span12"></div>
+	    <div class="span5">
+	    	<div class="notice" id="notice">
+  				<h2 class="notice-heading">通知:</h2>
+			</div>
+	    </div>
+	    <div class="span1">
+	    	<img src="./shen_files/middle.png" class="middle">
+	    </div>
+	    <div class="span5">
+		    <form class="form-signin" id="login-form" novalidate="novalidate">
+		        <h2 class="form-signin-heading">网络准入认证系统</h2>
+		        
+				<input type="hidden" name="ac_id" value="1">
+				<input type="hidden" name="user_ip" value="172.17.150.167"> 
+				<input type="hidden" name="nas_ip" value="">
+				<input type="hidden" name="user_mac" value=""> 
+				<input type="hidden" name="url" value="">
+				
+		        <div class="control-group">
+					<div class="controls">
+						<input id="id_userName" type="text" name="username" class="input-block-level" placeholder="输入账号/用户名">
+				  	</div>
+				</div>
+				<div class="control-group">
+					<div class="controls">
+						<input id="id_userPwd" type="password" name="password" class="input-block-level" placeholder="输入密码">
+				  	</div>
+				</div>
+		        <label class="checkbox">
+		        	<input type="checkbox" value="remember-me"> 记住账号
+		        </label>
+		        <div class="row-fluid row-no-padding">
+		        	<div class="span4">
+						<!-- <label id="id_lable_loginbutton_quickauth" class="pc-edited-text pc-ui-button pc-event-click pc-event-dbclick" name="login" data-pcrole="pc-role-pceditbtn">上线</label> -->
+			        	<!-- <button id="id_lable_loginbutton_quickauth" class="btn btn-block btn-primary"  name="login" >登录</button> -->
+						<!-- <button id="id_lable_loginbutton_quickauth" class="pc-edited-text pc-ui-button pc-event-click pc-event-dbclick"  name="login" data-pcrole="pc-role-pceditbtn" >登录</button> -->
+						<label id="id_lable_loginbutton_quickauth" class="btn btn-block btn-primary pc-edited-text pc-ui-button pc-event-click pc-event-dbclick" name="login" data-pcrole="pc-role-pceditbtn">登录</label>
+			        </div>
+			        <div class="span4">
+			        	<button class="btn btn-block btn-danger"  type="button">注销</button>
+			        </div>
+			        <div class="span4">
+			        	<a href="http://10.255.0.38/srun_portal_pc?ac_id=1" class="btn btn-block btn-success" target="_blank">自服务</a>
+			        </div>
+			    </div>
+		    </form>
+		    <div class="row-fluid row-no-padding">
+		    	<div class="span4"><hr></div>
+		    	<div class="span4 others">其他认证方式</div>
+		    	<div class="span4"><hr></div>
+		    </div>
+		    <div class="row-fluid row-margin">
+		    	<div class="span6 phone"><a href="10.255.0.38"><img src="./shen_files/phone.png">手机认证</a></div>
+		    	<div class="span6 weixin"><a href="http://10.255.0.38/srun_portal_pc_weixin?ac_id=1&amp;ac_type="><img src="./shen_files/weixin.png">微信认证</a></div>
+		    </div>
+		    <div class="row-fluid row-margin">
+		    	<ul class="links ft">
+			    	<li class="links_item">
+			    		<a class="android">Android</a>
+			            <div class="links-qrcode android-qrcode">
+			                <a href="10.255.0.38" target="_blank">
+				                <img id="android-qrcode-src" src="10.255.0.38">
+				                <p>扫一扫下载Android客户端</p>
+			                </a>
+			                <div id="qrcode" style="display: none;" title="10.255.0.38"><canvas width="128" height="128" style="display: none;"></canvas><img alt="Scan me!" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAACKpJREFUeF7tndt26zgMQ9v//+jOyiSndWSL2kDopBf0NbQtgSB4kZO+v729fbyd+Pfx8XX79/f36ZO2dhejrW3HPaotVs8erxttZ/elex3t6F67XHbxSAiwIelIvhDgQapRRkcBrkBTvB50y+fldwpA5a16eCVpHYt2JbNjbyt1mO3PffYZWI73DAFEVla5PQQYirdR0kSsD82jAI+hiBVAYXqVt7o/c+V0hE3Z3/Zaup/tNbQjWK3RrQ+q66YpQAGIgqJE7+yeIcCVJl3+CQFERaVkjwLcEKCAUXWIAvxgBVjlOFJFu62RkodnU8iO9Y/yXRGaBsVKxL5NDdABYAgQBbjjEU0JUYBj4nzbIpCkg5WcKpXySkbJ57RNc0lL7z+u9dukgI6cRs8M1FaJOHhlQx0UAoAOIQqw7/UpwaIANwSSAq5AWClgJXezz5UqnTrInSXQPVRppYqm6v606FTSIk0dyrpeehoYAmgyHwIsThspoVZRTaNXibStratopxOASqZi17HZajL3Ez5zZd4ltOKfl74T6JDDbQNfeV0IMKnKQwCtBlAim9pGAYY2SZkuUlX51grw0VFZQLopOc1ZllK80bU461BItCpIIbS22XsIUGMXAtjc2l9Io26cXtElRAEoUl92LQqgAE8niLO+Wd/i8RV0zdSukv2uGsApmsdgGtcSAhzwgx66PLsIDAG6wn/xVm0IIAKtyGRSQH06d0aUW6eBilPdceyWDEqBOCNRVbG7+xFj4dO8w5Hjs5U90HVbr4TR3Lfqh0OAehIYAlAa3+yiACJgl1poNghy5ebZL4RU7SJNTQpslGTUbnw2TR3VmpV0GgIo3j84N5ilsRDgQVmeRbaiTFGANbujAGuM7ixoZFO7l6eA7Y9EnXHwUVX6Tr5zawylcxE58Wk+UxxlzRQvZY2lEoYA94MZBdiqTXPIvWr7zgjQlreCK4ZRRtMooXarGQRds0KIX60AFDDFQV2tzL/7KHm3e95fEc4tXCt83JS2Ow2kKSAEuLqDdhYdBAsBFP0VevTLbTscRKPwWyuAMwmsWhdaGI3RJPr605w6UokmuhblRQ96z60dJdiqeCzvGQL4XUAIcKMWLb4qRjsRokh5FOCKwM4HUYA/rgCzLuAMeesYZHQoxar+oEOcszFSTvWqPL/9DLeBZ29OcaQLBC2oqqJWwaG7IHX3TVPy/4EQBdhTMQqghOdiOFLJjxMxCrs7HKm0WI4MK/vpULTdfugksOJEx5SQyp0CWAhwXPnfBWUI0PdiZhTgpHGsA+xqRkDV4dengO0cgMqwUjV3DGDcdYmlDDKnrSyd/ytdBsVSuefdK2Eu0E4xdzSVmm3QXRfyqGgUAhwAFgLsQfmRCkBbNjFopub0bN1tfzrW6Z7IdXRNyvppJ7araehZAJW+rkXPIuiMAyWaWy92LtCz4OrC1V0Xfi28a6EUiBBACSWfmCHAAuc/mwI0/n1ZKy0InerRnl15Np0tVHMASg5aEI4pRklNtH7bnQZ2/0qY4oQQ4OAFjffL+dz6j2I3ttshwKKNXUFPOxfaGrtFbRsBOo6DaYHYIYVnAFbJ/PgZTUduG+gOvagPdnsNAfauokSt0l0IcIAABbYqhqIAx9SKAojtHI3QP5sCVsXQ7HNXFunzXBXpKproOqmdq2gKMUuyd7wQQntQCkpHdI5pJAQ4RrXl6+EhgE/tlysAHQQp0lsRYgaVO1WjbZmbms5oy56NZamoIUAdvSHADZ9ns3Y2cXNHzVGASQ0QBYgCfJAShioAtVOqdFpTuAWVMkRxX7xw90B8Uw3OVtfjfxhBHUvtQoBj1yhkpKR6ahEYAqxibv9FlO0VLyUAdZ5SULlVtAOKsi532FRdN3OeiwFtjVdqWh5h0y+G0H57BMjdfAhQvyzSRo4QYB/TLmmjAAf66IIZBXiSAmwPgyjoilPpIQyVNDfP0/rmkZbKeQ3s2VjuUnQI4L+YOYIZAhykgCjAHhRKlIpgVbGtDMTwv493HdndbtFUsZJy6gT3ebRrUs42qhRNU8luP7MU0MW+EKD+BZIQYD04u7NwI7IjX7sDF8XJHcqkDKvwz8TRm7rVtpK3ZlLY9WyqWu7YVuT8p3k50YPfKCq7AMq+Z0fTs8kXAiz+u3YIcEUgCnBjAlWOrvydFNA3u8BvBdP8Q9vFMYLohI+2O6supuPFDtqLK7UJrQ/acKDfCwgB1q6ZYRQC3LBz26Et9G3M31TNXbk8BDgIkjPqg1ksugQ7O0KVtLjWmccsykkgXajSs4cAdbfgKppLgxDgwc6FAk+LzBDgwCGrkWtSAKXh3m6nAPSLIf4jv648m+00hSl7UdLdbD5BJ4vKcEmpW8oOLgSo6RACKOGysI0C7AGiA7Bq6PTI0Au/EOLygMoytVtttqM+qPZKuxqaDs5oXRVfhQAnHXyFAJPqfgtMR6tEp3hKpEUBFA1Z2FJpp3ZJAVcEuuopfBpIOaFEGo1e99lnyDBVB3fNFBOlDSzbUHoa2LEht+J1nx0CrJGLAhzIqVPpX6Cm0Turg5R7nK4ASo6pAKO53QFvlQupI+kaRwcpGK1j8TELd6+nvxVMwQ0BQgALASqF1G5chFLUWhtouigKcACkCwrN0UkBN6TcGqBsT+AXHWiKaQq09kJPURh3r+V19B9G0P63q9Wj0eWC4hLCqVVcJytY2ikuBNCoEAKIuZYCRhnsRpOSbmhK61izQj96dqLs9aVtYFVszaZ4IcAVGRpYq64mBBAngU5noeRyGr0hQGMH4qrKr04BSm6ifXPHPUfmu3mRXke7kUqWlXvMUp+LnZ0C3Ad2yd2MVCGA65nrdaN/nnoa6C69ilYayVUkdM0SZvf5MQrgOogOiVZyNLsPLbzcdSjromShdmesWXn2t3kplALxjGiixd3ZqqJU+lQJyxQQBTjOk7Qwc51AlG/lG/fZUYADZP+SAvwHiNWTKzmeaNIAAAAASUVORK5CYII=" style="display: block;"></div>
+			            </div>
+			        </li>
+			    	<li class="links_item"><a href="10.255.0.38" target="_blank">Windows</a></li>
+			        <li class="links_item">
+			        	<a class="iphone">iPhone</a>
+			            <div class="links-qrcode iphone-qrcode">
+			                <a href="10.255.0.38" target="_blank">
+				                <img src="./shen_files/iPhone-Qrcode.png">
+				                <p>扫一扫下载iPhone客户端</p>
+			                </a>
+			            </div>
+			        </li>
+				</ul>
+		    </div>
+	    </div>
+  	</div>
+</div>
+
+</div>
+<div style="display:none;">SRunPortalSvr V1.01 B20191104</div>
+
+</body></html>
